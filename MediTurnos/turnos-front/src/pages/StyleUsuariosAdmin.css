@@ -1,0 +1,34 @@
+.usuarios-admin{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.usuarios-admin h2{
+    color:#0d5c91;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.tabla-usuarios{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.tabla-usuarios th{
+    background:#0d5c91;
+    color:white;
+    padding:15px;
+}
+
+.tabla-usuarios td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+.tabla-usuarios tr:hover{
+    background:#f3f8fc;
+}

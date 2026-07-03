@@ -1,0 +1,226 @@
+/* CONTENEDOR GENERAL */
+
+.disponibilidad-admin{
+
+    width: 100%;
+    padding: 30px;
+}
+
+/* TÍTULO */
+
+.titulo-disponibilidad{
+
+    text-align: center;
+    font-size: 42px;
+    color: #0d5c9e;
+    margin-bottom: 35px;
+}
+
+/* DOS COLUMNAS */
+
+.contenedor-disponibilidad{
+
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* =======================
+   COLUMNA IZQUIERDA
+======================= */
+
+.lista-doctores{
+
+    width: 30%;
+}
+
+/* TARJETAS */
+
+.card-doctor{
+
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,.12);
+    transition: .3s;
+}
+
+.card-doctor:hover{
+
+    transform: translateY(-3px);
+}
+
+/* NOMBRE */
+
+.card-doctor h3{
+
+    color: #0d5c9e;
+    margin-bottom: 8px;
+}
+
+/* ESPECIALIDAD */
+
+.card-doctor p{
+
+    color: gray;
+    margin-bottom: 15px;
+}
+
+/* BOTÓN */
+
+.card-doctor button{
+
+    width: 100%;
+    padding: 12px;
+
+    background: #2f90c7;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.card-doctor button:hover{
+
+    background: #0d5c9e;
+}
+
+/* =======================
+   PANEL DERECHO
+======================= */
+
+.panel-disponibilidad{
+
+    width: 70%;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,.12);
+}
+
+/* TITULO */
+
+.panel-disponibilidad h2{
+
+    color:#0d5c9e;
+
+    margin-bottom:25px;
+}
+
+/* =======================
+   DISPONIBILIDAD
+======================= */
+
+.card-disponibilidad{
+
+    border:1px solid #d8d8d8;
+
+    border-radius:10px;
+
+    padding:18px;
+
+    margin-bottom:18px;
+}
+
+/* BOTONES */
+
+.acciones{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:15px;
+}
+
+.acciones button{
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    background:#2f90c7;
+
+    color:white;
+
+    transition:.3s;
+}
+
+.acciones button:hover{
+
+    background:#0d5c9e;
+}
+
+/* =======================
+   FORMULARIO
+======================= */
+
+.form-disponibilidad{
+
+    margin-top:40px;
+
+    border-top:2px solid #ececec;
+
+    padding-top:30px;
+}
+
+.form-disponibilidad h3{
+
+    color:#0d5c9e;
+
+    margin-bottom:20px;
+}
+
+.form-disponibilidad input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border:1px solid #d3d3d3;
+
+    border-radius:8px;
+
+    font-size:15px;
+}
+
+.form-disponibilidad button{
+
+    width:100%;
+
+    padding:14px;
+
+    background:#0d5c9e;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+}
+
+.form-disponibilidad button:hover{
+
+    background:#08497e;
+}

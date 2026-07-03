@@ -1,0 +1,287 @@
+/* ===========================
+   CONTENEDOR GENERAL
+=========================== */
+
+.citas-admin{
+    width: 95%;
+    margin: 30px auto;
+}
+
+/* ===========================
+   TITULO
+=========================== */
+
+.titulo-citas{
+    text-align: center;
+    color: #1565c0;
+    font-size: 42px;
+    margin-bottom: 35px;
+}
+
+/* ===========================
+   DASHBOARD
+=========================== */
+
+.dashboard-citas{
+    display: flex;
+    gap: 25px;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.card-dashboard{
+
+    flex:1;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.card-dashboard:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.18);
+
+}
+.card-dashboard h3{
+
+    margin-bottom:15px;
+    font-size:22px;
+
+}
+
+.card-dashboard h2{
+
+    font-size:55px;
+
+    margin-top:10px;
+
+    color:#1565c0;
+
+}
+
+/* Colores */
+
+.pendientes{
+    border-top: 6px solid #f4b400;
+}
+
+.confirmadas{
+    border-top: 6px solid #34a853;
+}
+
+.canceladas{
+    border-top: 6px solid #ea4335;
+}
+
+/* ===========================
+   SECCIONES
+=========================== */
+
+.seccion-citas{
+    margin-bottom: 45px;
+}
+
+.titulo-seccion{
+    color: #1565c0;
+    margin-bottom: 20px;
+    border-left: 6px solid #1565c0;
+    padding-left: 12px;
+}
+
+.sin-registros{
+    text-align: center;
+    color: gray;
+    font-style: italic;
+}
+
+/* ===========================
+   TARJETA DE CITA
+=========================== */
+
+.card-cita{
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0px 5px 18px rgba(0,0,0,.12);
+
+    transition: .3s;
+
+}
+
+.card-cita:hover{
+
+    transform: translateY(-3px);
+
+}
+
+/* ===========================
+   INFORMACIÓN
+=========================== */
+
+.card-cita h3{
+
+    color: #1565c0;
+
+    margin-bottom: 18px;
+
+}
+
+.card-cita p{
+
+    margin: 10px 0;
+
+    font-size: 17px;
+
+}
+
+.card-cita strong{
+
+    color: #444;
+
+}
+
+/* ===========================
+   BOTONES
+=========================== */
+
+.acciones-cita{
+
+    margin-top: 25px;
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+.acciones-cita button{
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 12px 22px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    color: white;
+
+    transition: .3s;
+
+}
+
+.acciones-cita button:first-child{
+
+    background: #2e7d32;
+
+}
+
+.acciones-cita button:first-child:hover{
+
+    background: #1b5e20;
+
+}
+
+.acciones-cita button:last-child{
+
+    background: #d32f2f;
+
+}
+
+.acciones-cita button:last-child:hover{
+
+    background: #b71c1c;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    .dashboard-citas{
+
+        flex-direction: column;
+
+    }
+
+}
+.info-cita{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    margin-bottom:25px;
+
+}
+.item-cita{
+
+    background:#f8fbff;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    border-left:5px solid #1976d2;
+
+}
+.valor-item{
+
+    font-size:19px;
+
+    font-weight:bold;
+
+    color:#1565c0;
+
+}
+.pendientes{
+
+    background:linear-gradient(135deg,#fff8dc,#ffffff);
+
+}
+
+.confirmadas{
+
+    background:linear-gradient(135deg,#e8fff1,#ffffff);
+
+}
+
+.canceladas{
+
+    background:linear-gradient(135deg,#ffecec,#ffffff);
+
+}
